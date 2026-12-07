@@ -73,6 +73,6 @@ Open a new terminal (in Visual Studio Code, select **Terminal** > **New Terminal
 
     > **Tip**: On Windows, if running `python` opens the Microsoft Store instead, you may need to turn off the **python.exe** app execution alias in **Settings** > **Apps** > **Advanced app settings** > **App execution aliases**, and then open a new terminal.
 
-## Summary
+## Next steps
 
-You now have the necessary accounts and tools to get started with Ai agent development in Visual Studio Code.
+Now you have the environment set up, you're ready to start the [Use Claude in Microsoft Foundry](./01-get-started-in-foundry.md) exercise.

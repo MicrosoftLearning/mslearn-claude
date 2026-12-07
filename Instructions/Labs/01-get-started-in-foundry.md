@@ -9,7 +9,7 @@ lab:
 
 # Use Claude in Microsoft Foundry
 
-![Image of Anton.](./media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab; in which you'll use Microsoft Foundry to develop an AI agent based on an Anthropic *Claude* model.
+![Image of Anton.](./Media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab; in which you'll use Microsoft Foundry to develop an AI agent based on an Anthropic *Claude* model.
 
 This exercise should take approximately **60** minutes to complete.
 
@@ -32,7 +32,7 @@ Microsoft Foundry uses *projects* to organize models, resources, data, and other
     - **Resource group**: *Create or select a resource group*
     - **Region**: Select any of the **AI Foundry recommended** regions in [this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#supported-regions){:target="_blank"}
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
+    > ![Image of Anton.](./Media/anton-icon.png)<br/>**Tip**: Depending on your permissions in the Azure subscription, you may need to clear the option to set up recommended resources.
 
 1. Wait for your project to be created, and close any welcome dialogs that are displayed. It may take a few minutes. After creating or selecting a project in the new Foundry portal, it should open in a page similar to the following image:
 
@@ -52,13 +52,13 @@ At the heart of every AI agent, there's a large language model (LLM). The Foundr
 
     ![Screenshot of the AI Foundry model catalog.](./Media/anthropic-models.png)
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: If there are no models from Anthropic available in your project, it could be beause you're using a subscription in which paying for Anthropic models through the marketplace is not supported (such as a free trial) or because your project was created in a region in which Anthropic models are not avaialable (in which case, create a new project in a supported region)<br><br>See [Deploy and use Claude models in Microsoft Foundry](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-claude){:target="_blank"} for information about subscription prerequisites and supported regions.
+    > ![Image of Anton.](./Media/anton-icon.png)<br/>**Tip**: If there are no models from Anthropic available in your project, it could be beause you're using a subscription in which paying for Anthropic models through the marketplace is not supported (such as a free trial) or because your project was created in a region in which Anthropic models are not avaialable (in which case, create a new project in a supported region)<br><br>See [Deploy and use Claude models in Microsoft Foundry](https://learn.microsoft.com/azure/foundry/foundry-models/how-to/use-foundry-models-claude){:target="_blank"} for information about subscription prerequisites and supported regions.
 
 1. Select a Claude *Haiku* model that is hosted on Azure to view its details.
 
     ![Screenshot of the Claude Haiku 5.5 model page.](./Media/haiku-model.png)
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: You can compare models in the Foundry Portal to find the one with optimal metrics for your use case. In this exercise, Claude Haiku will provide sufficient functionality and performance at the lowest cost.
+    > ![Image of Anton.](./Media/anton-icon.png)<br/>**Tip**: You can compare models in the Foundry Portal to find the one with optimal metrics for your use case. In this exercise, Claude Haiku will provide sufficient functionality and performance at the lowest cost.
 
 1. Use the **Deploy** button to deploy the model using the default settings. Deployment may take a minute or so. If deployment with the default settings fails, you can try using custom settings.
 
@@ -75,7 +75,7 @@ You can use the playground to explore the model by chatting with it.
 1. Use the button at the bottom of the left navigation pane to hide it and give yourself more room to work with.
 1. In the **Chat** pane, enter a prompt such as `Who was Ada Lovelace?`, and review the response.
 
-    ![Screenshot of the chat pane with a response.](./media/chat-response.png)
+    ![Screenshot of the chat pane with a response.](./Media/chat-response.png)
 
 1. Enter a follow-up prompt, such as `Tell me more about her work with Charles Babbage.` and review the response.
 
@@ -108,7 +108,7 @@ So far you've successfully deployed and tested a Claude model in Microsoft Found
 
 1. In the playground page in the Foundry portal, use the **</> Continue in code** button to view sample Python code to use the Claude Haiku model in your project. Select **Entra ID authentication**.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: You can choose between *Entra ID authentication* (which uses a user identity with access to the Foundry resource in Azure) and *Key authentication* (which uses an API key). Using an API key is simpler to configure for testing, but in a production scenario, Entra ID authentication based on a managed identity for the client application is recommended.
+    > ![Image of Anton.](./Media/anton-icon.png)<br/>**Tip**: You can choose between *Entra ID authentication* (which uses a user identity with access to the Foundry resource in Azure) and *Key authentication* (which uses an API key). Using an API key is simpler to configure for testing, but in a production scenario, Entra ID authentication based on a managed identity for the client application is recommended.
 
 1. Note the `endpoint` and `deployment_name` variables in the code, which a client application uses to connect to your deployed Claude model. You'll need these later!
 
@@ -157,7 +157,7 @@ Now you're ready to implement the code that will submit prompts to Claude using 
 1. In the **Explorer** pane, in the **/computer-history-client** folder, select the **agent_client.py** file (<u>not</u> *app.py*) to open it.
 1. Review the existing code. You will complete three marked sections using the same approach as the console sample. In the two sections containing a **raise NotImplementedError(...)** placeholder, replace that line with the code provided below.
 
-    > ![Image of Anton.](./media/anton-icon.png)<br/>**Tip**: As you add code to the code file, be sure to maintain the correct indentation.
+    > ![Image of Anton.](./Media/anton-icon.png)<br/>**Tip**: As you add code to the code file, be sure to maintain the correct indentation.
 
 1. Find the comment **Import Azure Identity and Anthropic client libraries**, and add the following code to import the Azure Identity classes required to use Entra ID authentication, and the Anthropic Foundry client.
 
@@ -235,7 +235,7 @@ Now you're ready to test the app with your Claude model.
     ![Screenshot of the computing history app with a response to an image-based prompt.](./Media/computing-history-response2.png)
 
 1. Try another image with a prompt such as `What about this?` or `Tell me about this.`
-1. Use the reset button to start a new conversation, then ask an off-topic question such as `Give me a recipe for pancakes` to test the system instructions.
+1. Use the reset button to start a new conversation, then ask an off-topic question such as `Give me a recipe for chocolate cake` to test the system instructions.
 
 1. When you've finished testing the app, close the browser, and in Visual Studio, enter **CTRL+C** in the terminal pane, to stop the local web server.
 

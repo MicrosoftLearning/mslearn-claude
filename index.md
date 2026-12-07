@@ -1,5 +1,5 @@
 ---
-title: Exercise Instructions
+title: Claude in Foundry
 permalink: index.html
 layout: home
 ---
@@ -10,16 +10,10 @@ Change the title above AND IN THE _config.yml FILE (so that the page header in t
 When you're ready for the labs to be live - make the repo public and enable GitHub Pages publishing from the main branch (in the repo Settings | Pages).
 -->
 
-This page lists exercises associated with Microsoft skilling content on [Microsoft Learn](https://learn.microsoft.com)
+This page lists exercises associated with Microsoft skilling content in [Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/player?catalogId=module-10534076251820b66ae9dad89e1f9a0090c208df701752e2a5d32d8ef876bdd6&unitId=learn.wwl.claude-in-foundry.introduction)
 
-<!-- You can edit the paragraph above to provide a more specific description and links to content on Learn.
+> **Note**: To complete these exercises, you will need a [Microsoft Azure subscription](https://azure.microsoft.com/free) in which you have sufficient permissions to create and configure the required resources. You will also need sufficient quota and permissions in Micosoft Foundry to deploy Anthropic *Claude* models.
 
-Include the following note if an Azure subscription is required (or add something similar for any other requirements, such as a Microsoft 365 account).
-
-> **Note**: To complete these exercises, you will need a [Microsoft Azure subscription](https://azure.microsoft.com/free) in which you have sufficient permissions to create and configure the required resources.
-
-If a more complex setup is required, create a separate markdown file with setup instructions at \Instructions\Labs\00-setup.md - being sure to include "lab.title"" metadata at the top so it shows up the list below
--->
 
 <hr>
 

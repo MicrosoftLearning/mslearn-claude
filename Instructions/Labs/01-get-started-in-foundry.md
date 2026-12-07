@@ -3,7 +3,7 @@ lab:
   title: Use Claude in Microsoft Foundry
   description: Use an Anthropic Claude model in Microsoft Foundry to create an AI agent.
   level: 200
-  duration: 60 minutes
+  duration: 40 minutes
   islab: true
 ---
 
@@ -11,7 +11,7 @@ lab:
 
 ![Image of Anton.](./Media/anton-icon.png)<br/>**Hi, I'm Anton.**<br/>I'll be here to help you with hints and tips as you work through this lab; in which you'll use Microsoft Foundry to develop an AI agent based on an Anthropic *Claude* model.
 
-This exercise should take approximately **60** minutes to complete.
+This exercise should take approximately **40** minutes to complete.
 
 > **Note**: Many components of Microsoft Foundry, including the Microsoft Foundry portal, are subject to continual development. This reflects the fast-moving nature of artificial intelligence technology. Some elements of your user experience may differ from the images and descriptions in this exercise!
 
